@@ -1,6 +1,6 @@
 # Data Build Tool (DBT) - Medallion Architecture - MVP Project
 
-Portable dbt medallion architecture running on **Microsoft Fabric / SQL Server**, **Databricks (Spark)**, **DuckDB**, and **SQLite**. It analyzes how demographic attributes relate to benefit program participation and transitions back to work.
+Portable dbt medallion architecture running on **Microsoft Fabric (Warehouse) **, **Databricks (Warehouse)**, **DuckDB**, and **SQLite**. It analyzes how demographic attributes relate to benefit program participation and transitions back to work.
 
 ## Use Cases
 
