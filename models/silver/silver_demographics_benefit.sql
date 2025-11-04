@@ -90,7 +90,7 @@ select
     
     -- Derived metrics
     case 
-        when demographics.age between 18 and 25 then '18-25'
+        when demographics.age between 17 and 25 then '17-25'
         when demographics.age between 26 and 35 then '26-35'
         when demographics.age between 36 and 45 then '36-45'
         when demographics.age between 46 and 55 then '46-55'
